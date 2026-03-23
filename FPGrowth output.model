@@ -1,0 +1,14 @@
+=== Run information ===
+
+Scheme:       weka.associations.FPGrowth -P 2 -I -1 -N 10 -T 0 -C 0.9 -D 0.05 -U 1.0 -M 0.1
+Relation:     perfect_tree_reduced
+Instances:    16
+Attributes:   5
+              study_hours
+              attendance
+              assignment_performance
+              project_performance
+              final_grade
+=== Associator model (full training set) ===
+
+No rules found!
